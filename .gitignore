@@ -12,7 +12,6 @@ default.properties
 .gitmodules
 /.project
 /.pydevproject
-/.vscode
 .DS_Store
 *.iml
 *.orig
@@ -94,3 +93,4 @@ phpstan_custom.neon
 
 # ignore .htaccess files
 .htaccess
+config.bat
