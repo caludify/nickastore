@@ -12,7 +12,6 @@ default.properties
 .gitmodules
 /.project
 /.pydevproject
-/.vscode
 .DS_Store
 *.iml
 *.orig
@@ -67,3 +66,4 @@ doc/install.lock
 .idea/jsLinters/jshint.xml
 /composer.json
 /composer.lock
+config.bat
